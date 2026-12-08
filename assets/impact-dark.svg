@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 464" width="900" height="464" role="img" aria-label="Production Impact — Bento Grid">
+  <defs>
+    <clipPath id="impCD0"><rect x="0" y="0" width="442" height="224" rx="12"/></clipPath>
+    <clipPath id="impCD1"><rect x="458" y="0" width="442" height="224" rx="12"/></clipPath>
+    <clipPath id="impCD2"><rect x="0" y="240" width="442" height="224" rx="12"/></clipPath>
+    <clipPath id="impCD3"><rect x="458" y="240" width="442" height="224" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .ctitle { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #F8FAFC; }
+    .org { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 10px; font-weight: 600; fill: #94A3B8; letter-spacing: 0.6px; }
+    .pill { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; font-size: 10px; font-weight: 500; fill: #CBD5E1; }
+    .cbody { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11.6px; fill: #CBD5E1; }
+  </style>
+
+  <!-- Card 1: AI-Assisted Incident & Release Platform -->
+  <g clip-path="url(#impCD0)">
+    <rect x="0" y="0" width="442" height="224" fill="#0E1322"/>
+    <rect x="0" y="0" width="442" height="3" fill="#A855F7"/>
+    <circle cx="22" cy="22" r="3.5" fill="#A855F7"/>
+    <text x="33" y="25.5" class="org">BANCO FALABELLA</text>
+    <text x="18" y="48" class="ctitle">AI-Assisted Incident &amp; Release Platform</text>
+    <rect x="18" y="60" width="54" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="45" y="73.5" text-anchor="middle" class="pill">Python</text>
+    <rect x="78" y="60" width="60" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="108" y="73.5" text-anchor="middle" class="pill">Datadog</text>
+    <rect x="144" y="60" width="42" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="165" y="73.5" text-anchor="middle" class="pill">Loki</text>
+    <rect x="192" y="60" width="60" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="222" y="73.5" text-anchor="middle" class="pill">Argo CD</text>
+    <rect x="258" y="60" width="66" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="291" y="73.5" text-anchor="middle" class="pill">Langfuse</text>
+    <text x="18" y="102" class="cbody">Co-building an AI-assisted incident platform where an LLM agent</text>
+    <text x="18" y="120" class="cbody">correlates alerts and deployments across Datadog, Loki, and cloud,</text>
+    <text x="18" y="138" class="cbody">proposing approval-gated Rundeck remediation jobs. Also built a</text>
+    <text x="18" y="156" class="cbody">multi-agent issue-to-Argo CD release pipeline piloted on</text>
+    <text x="18" y="174" class="cbody">self-hosted open-weight models.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="441" height="223" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Card 2: GitOps & MCP in Production -->
+  <g clip-path="url(#impCD1)">
+    <rect x="458" y="0" width="442" height="224" fill="#0E1322"/>
+    <rect x="458" y="0" width="442" height="3" fill="#38BDF8"/>
+    <circle cx="480" cy="22" r="3.5" fill="#38BDF8"/>
+    <text x="491" y="25.5" class="org">BANCO FALABELLA</text>
+    <text x="476" y="48" class="ctitle">GitOps &amp; MCP in Production</text>
+    <rect x="476" y="60" width="79" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="515.5" y="73.5" text-anchor="middle" class="pill">Kubernetes</text>
+    <rect x="561" y="60" width="42" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="582" y="73.5" text-anchor="middle" class="pill">Helm</text>
+    <rect x="609" y="60" width="48" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="633" y="73.5" text-anchor="middle" class="pill">Vault</text>
+    <rect x="663" y="60" width="104" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="715" y="73.5" text-anchor="middle" class="pill">Cloudflare WAF</text>
+    <text x="476" y="102" class="cbody">Operating Kubernetes services and automated ETL workloads under</text>
+    <text x="476" y="120" class="cbody">GitOps with Helm and Argo CD. Took an internal Python MCP server</text>
+    <text x="476" y="138" class="cbody">from proof of concept to a hardened production service: build</text>
+    <text x="476" y="156" class="cbody">pipeline, Helm chart, Argo CD, Vault secrets, and Cloudflare WAF.</text>
+  </g>
+  <rect x="458.5" y="0.5" width="441" height="223" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Card 3: High-Availability Streaming, DR & IaC -->
+  <g clip-path="url(#impCD2)">
+    <rect x="0" y="240" width="442" height="224" fill="#0E1322"/>
+    <rect x="0" y="240" width="442" height="3" fill="#F59E0B"/>
+    <circle cx="22" cy="262" r="3.5" fill="#F59E0B"/>
+    <text x="33" y="265.5" class="org">BANCO FALABELLA</text>
+    <text x="18" y="288" class="ctitle">High-Availability Streaming, DR &amp; IaC</text>
+    <rect x="18" y="300" width="110" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="73" y="313.5" text-anchor="middle" class="pill">Kafka Confluent</text>
+    <rect x="134" y="300" width="72" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="170" y="313.5" text-anchor="middle" class="pill">Terraform</text>
+    <rect x="212" y="300" width="60" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="242" y="313.5" text-anchor="middle" class="pill">Ansible</text>
+    <rect x="278" y="300" width="85" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="320.5" y="313.5" text-anchor="middle" class="pill">GCP | Azure</text>
+    <text x="18" y="342" class="cbody">Operating observability for Kafka event streaming in high-availability</text>
+    <text x="18" y="360" class="cbody">transaction processing, cross-site disaster recovery planning,</text>
+    <text x="18" y="378" class="cbody">migrating Rundeck automations to Ansible Automation Platform, and</text>
+    <text x="18" y="396" class="cbody">managing Datadog, GCP, Azure, and Cloudflare with Terraform.</text>
+  </g>
+  <rect x="0.5" y="240.5" width="441" height="223" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+
+  <!-- Card 4: Fortune 500 Observability at Scale -->
+  <g clip-path="url(#impCD3)">
+    <rect x="458" y="240" width="442" height="224" fill="#0E1322"/>
+    <rect x="458" y="240" width="442" height="3" fill="#10B981"/>
+    <circle cx="480" cy="262" r="3.5" fill="#10B981"/>
+    <text x="491" y="265.5" class="org">INNFINIT SPA</text>
+    <text x="476" y="288" class="ctitle">Fortune 500 Observability at Scale</text>
+    <rect x="476" y="300" width="79" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="515.5" y="313.5" text-anchor="middle" class="pill">Prometheus</text>
+    <rect x="561" y="300" width="60" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="591" y="313.5" text-anchor="middle" class="pill">Grafana</text>
+    <rect x="627" y="300" width="60" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="657" y="313.5" text-anchor="middle" class="pill">Datadog</text>
+    <rect x="693" y="300" width="38" height="20" rx="5" fill="#161E33" stroke="#334155" stroke-width="0.9"/>
+    <text x="712" y="313.5" text-anchor="middle" class="pill">AWS</text>
+    <text x="476" y="342" class="cbody">Three years delivering reliability and observability across Liberty</text>
+    <text x="476" y="360" class="cbody">Mutual US (RCA, postmortems, Splunk → Datadog migration), Sovos</text>
+    <text x="476" y="378" class="cbody">(observability lead — Prometheus Operator &amp; Grafana Cloud across</text>
+    <text x="476" y="396" class="cbody">dev/QA/prod), Red Salud (HA Prometheus/Grafana/Loki + Slack/</text>
+    <text x="476" y="414" class="cbody">Teams/PagerDuty), and Liberty Andes (3-country Datadog Terraform).</text>
+  </g>
+  <rect x="458.5" y="240.5" width="441" height="223" rx="12" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+</svg>
